@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Macbeth</title>
+</head>
+
+<body>
+    <!-- starting page -->
+    <div class="start" id="start">
+        <h1 id="title">Welcome to Macbeth's Apparitions.</h1>
+        <p id="instructions">
+            It’s a dark time in Scotland as Macbeth is being told the 3 apparitions
+            told in Act 4, scene 1, you as Macbeth's conscience must choose the best
+            path.
+        </p>
+        <button id="start-btn">Enter Macbeth's mind</button>
+    </div>
+
+    <!--apparitions page-->
+    <div class="apparitions" id="apparitions" style="display: none">
+        <h1>Instructions</h1>
+        <p id="apparitions-instructions">
+            You are tasked with protecting Macbeth and choosing the right path. 
+            You will be tasked with choosing the correct interpretation
+            from Macbeth's perspective, and from your perspective as his conscience. 
+            More than 1 answer can be correct, but some are wrong, choose wisely.
+        </p>
+        <div id="apparitionList" class="apparition-list">
+            <ul>
+                <li><button id="apparition1">Apparition 1</button></li>
+                <li><button id="apparition2">Apparition 2</button></li>
+                <li><button id="apparition3">Apparition 3</button></li>
+            </ul>
+
+            <button id="backBtn" style="display: none">Back</button>
+        </div>
+    </div>
+
+    <!-- apparation 1 -->
+    <div id="apparition1-content" class="apparition-content" style="display: none">
+        <h2>Apparition 1</h2>
+        <p>
+            "Macbeth! Macbeth! Macbeth! Beware Macduff; Beware the thane of Fife.
+            dismiss me. Enough."(IV.i.81-82)
+        </p>
+        <div class="interpretations">
+        <div id="macbeth-interpretation">
+            <h3>Macbeth's interpretation:</h3>
+            <input type="checkbox" id="macbethInput1" value="correct"/>
+            <label for="macbethInput1">ignoring the warning.</label><br />
+            <input type="checkbox" id="macbethInput2" value="correct"/>
+            <label for="macbethInput2">Kill Macduff's family.</label><br />
+            <input type="checkbox" id="macbethInput3" value="wrong"/>
+            <label for="macbethInput3">Kill Macduff.</label><br />
+            <input type="checkbox" id="macbethInput4" value="wrong"/>
+            <label for="macbethInput4">Get to Macduff before he gets to me.</label><br />
+        </div>
+
+        <div id="conscience-interpretation">
+            <h3>Conscience's interpretation:</h3>
+            <input type="checkbox" id="conscienceInput1" value="correct"/>
+            <label for="conscienceInput1">Prepare for war.</label><br />
+            <input type="checkbox" id="conscienceInput2" value="correct"/>
+            <label for="conscienceInput2">Avoid Macduff at all costs.</label><br />
+            <input type="checkbox" id="conscienceInput3" value="correct"/>
+            <label for="conscienceInput3">Protect yourself.</label><br />
+            <input type="checkbox" id="conscienceInput4" value="wrong"/>
+            <label for="conscienceInput4">Do not flee Scotland.</label><br />
+        </div>
+        </div>
+    </div>
+
+    <!-- apparation 2 -->
+    <div id="apparition2-content" class="apparition-content" style="display: none">
+        <h2>Apparition 2</h2>
+        <p>
+            "Be bloody, bold, and resolute; laugh to scorn The power of man, for
+            none of woman born Shall harm Macbeth."(IV.i.90-93)
+        </p>
+    
+    <div class="interpretations2">
+        <div id="macbeth-interpretation2">
+            <h3>Macbeth's interpretation:</h3>
+            <input type="checkbox" id="macbeth2Input1" value="correct"/>
+            <label for="macbeth2Input1">No one can stop me.</label><br />
+            <input type="checkbox" id="macbeth2Input2" value="wrong"/>
+            <label for="macbeth2Input2">I will die today.</label><br />
+            <input type="checkbox" id="macbeth2Input3" value="wrong"/>
+            <label for="macbeth2Input3">I will not rule for forever.</label><br />
+            <input type="checkbox" id="macbeth2Input4" value="correct"/>
+            <label for="macbeth2Input4">I am invincible.</label><br />
+        </div>
+
+        <div id="conscience-interpretation2">
+            <h3>Conscience's interpretation:</h3>
+            <input type="checkbox" id="conscience2Input1" value="correct"/>
+            <label for="conscience2Input1">I could be killed by a woman.</label><br />
+            <input type="checkbox" id="conscience2Input2" value="correct"/>
+            <label for="conscience2Input2">I can still die.</label><br />
+            <input type="checkbox" id="conscience2Input3" value="correct"/>
+            <label for="conscience2Input3">Anyone born of c-section can kill me.</label><br />
+            <input type="checkbox" id="conscience2Input4" value="wrong"/>
+            <label for="conscience2Input4">Why should I fear death?</label><br />
+
+        </div>
+        </div>
+    </div>
+
+    <!-- apparation 3 -->
+    <div id="apparition3-content" class="apparition-content" style="display: none">
+        <h2>Apparition 3</h2>
+        <p>
+            "Macbeth shall never vanquished be until Great Birnam Wood to Dunsinane
+            Hill Shall come to Dunsinane."(IV.i.103-107)
+        </p>
+    
+    <div class="interpretations3">
+        <div id="macbeth-interpretation3">
+            <h3>Macbeth's interpretation:</h3>
+            <input type="checkbox" id="macbeth3Input1" value="wrong"/>
+            <label for="macbeth3Input1">Trees can walk.</label><br />
+            <input type="checkbox" id="macbeth3Input2" value="wrong"/>
+            <label for="macbeth3Input2">They will plant a tree at my castle.</label><br />
+            <input type="checkbox" id="macbeth3Input3" value="correct"/>
+            <label for="macbeth3Input3">Tree's cannot move.</label><br />
+            <input type="checkbox" id="macbeth3Input4" value="correct"/>
+            <label for="macbeth3Input4">I will not be vanquished.</label><br />
+        </div>
+
+        <div id="conscience-interpretation3">
+            <h3>Conscience's interpretation:</h3>
+            <input type="checkbox" id="conscience3Input1" value="correct"/>
+            <label for="conscience3Input1">The trees can be moved via branches.</label><br />
+            <input type="checkbox" id="conscience3Input2" value="wrong"/>
+            <label for="conscience3Input2">Trees are not alive.</label><br />
+            <input type="checkbox" id="conscience3Input3" value="wrong"/>
+            <label for="conscience3Input3" >The trees can be used as a weapon.</label><br />
+            <input type="checkbox" id="conscience3Input4" value="correct"/>
+            <label for="conscience3Input4">They can be used as cover, up the mountain</label><br />
+        </div>
+        </div>
+    </div>
+
+    <!-- ending-->
+    <div id="ending" class="ending" style="display: none">
+        <h1>Thank you for exploring Macbeth's Apparitions!</h1>
+        <p>
+            We hope you enjoyed entering Macbeth's mind and determining the reality
+            of his visions, and how they are altered.
+        </p>
+        <div id="ending-options">
+            <p>Your score: <span id="final-score"></span>/14</p>
+            <button id="restart-btn">Restart</button>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+
+</html>

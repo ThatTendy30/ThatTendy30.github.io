@@ -1,0 +1,507 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    position: relative;
+    background-image: url('MacbethCastle.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+body::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: -1;
+}
+
+#start-btn{
+    display: block;
+    margin: 0 auto;
+    margin-top: 150px;
+    font-size: 1.7rem;
+    background: #641414;
+    padding: 15px 30px;
+    cursor: pointer;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+#start-btn:hover{
+    transform: scale(1.05);
+}
+
+#instructions{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.7rem;
+    text-align: center;
+    padding-top: 75px;
+    max-width: 1000px;
+    margin: 0 auto;
+    color: white;
+}
+
+#title{
+    text-align: center;
+    font-size: 3.5rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    padding-top: 65px;
+    color: white;
+}
+
+/* apparitions */
+#apparitions{
+    display: none;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    min-height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.apparition-list{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 125px;
+}
+
+.apparition-list button{
+
+    padding: 15px 30px;
+    margin-right: 15px;
+    text-align: center;
+    background: #641414;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.apparition-list button:hover{
+    transform: scale(1.05);
+}
+
+.apparition-list ul{
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    padding: 0;
+}
+
+.apparitions h1{
+    color: white;
+    font-size: 3.5rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 50px;
+
+}
+
+#apparitions-instructions{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    color: white;
+}
+
+#apparition1{
+    background: url('armed head.jpeg');
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 220px;
+} 
+
+#apparition2{
+    background: url('bloody child.jpeg');
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 220px;
+} 
+
+#apparition3{
+    background: url('crowned child.jpeg');
+    background-size: cover;
+    background-position: center;
+    width: 220px;
+    height: 250px;
+}
+
+.viewed{
+    filter: blur(2px);
+    cursor: not-allowed;
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+/* back button */
+#backBtn{
+    display: block;
+    margin-top: 75px;
+    font-size: 2.7rem;
+    background: #641414;
+    padding: 15px 30px;
+    cursor: pointer;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+#backBtn:hover{
+    transform: scale(1.05);
+}
+
+/* apparition 1 */
+
+#apparition1-content{
+    color: white;
+}
+
+.interpretations {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 80px;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+#apparition1-content h2{
+    text-align: center;
+    font-size: 3.4rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-top: 50px;
+}
+
+#apparition1-content p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    color: white;
+    padding-top: 50px;
+}
+
+#macbeth-interpretation{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    text-align: left;
+    color: white;
+    padding-top: 25px;
+
+}
+#conscience-interpretation h3{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    text-align: center;
+    color: white;
+    margin-bottom: 15px;
+}
+
+#conscience-interpretation{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    text-align: left;
+    color: white;
+    padding-top: 25px;
+}
+
+#macbeth-interpretation h3{
+    font-size: 2rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#macbeth-interpretation,
+#conscience-interpretation {
+    flex: 1;
+    color: white;
+    min-width: 0;
+    margin: 0;
+        padding: 0;
+        box-shadow: 10px 10px 10px 10px rgba(249, 2, 2, 0.617);
+}
+
+#macbeth-interpretation label,
+#conscience-interpretation label {
+    display: inline-block;
+    margin-left: 8px;
+}
+
+#macbeth-interpretation h3,
+#conscience-interpretation h3 {
+    font-size: 2rem;
+    margin: 0 0 20px 0;
+    padding-top: 0;
+}
+
+/* apparition 2 */
+
+
+
+#apparition2-content {
+    color: white;
+}
+
+.interpretations2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 80px;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+#apparition2-content h2 {
+    text-align: center;
+    font-size: 3.4rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-top: 50px;
+}
+
+#apparition2-content p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    color: white;
+    padding-top: 50px;
+}
+
+#macbeth-interpretation2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    text-align: left;
+    color: white;
+    padding-top: 25px;
+
+}
+
+#conscience-interpretation2 h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    text-align: center;
+    color: white;
+    margin-bottom: 15px;
+}
+
+#conscience-interpretation2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    text-align: left;
+    color: white;
+    padding-top: 25px;
+}
+
+#macbeth-interpretation2 h3 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#macbeth-interpretation2,
+#conscience-interpretation2 {
+    flex: 1;
+    color: white;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    box-shadow: 10px 10px 10px 10px rgba(249, 2, 2, 0.617);
+}
+
+#macbeth-interpretation2 label,
+#conscience-interpretation2 label {
+    display: inline-block;
+    margin-left: 8px;
+}
+
+#macbeth-interpretation2 h3,
+#conscience-interpretation2 h3 {
+    font-size: 2rem;
+    margin: 0 0 20px 0;
+    padding-top: 0;
+}
+
+/* apparition 3 */
+
+#apparition3-content {
+    color: white;
+}
+
+.interpretations3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 80px;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+#apparition3-content h2 {
+    text-align: center;
+    font-size: 3.4rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-top: 50px;
+}
+
+#apparition3-content p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    color: white;
+    padding-top: 50px;
+}
+
+#macbeth-interpretation3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    text-align: left;
+    color: white;
+    padding-top: 25px;
+
+}
+
+#conscience-interpretation3 h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    text-align: center;
+    color: white;
+    margin-bottom: 15px;
+}
+
+#conscience-interpretation3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    text-align: left;
+    color: white;
+    padding-top: 25px;
+}
+
+#macbeth-interpretation3 h3 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#macbeth-interpretation3,
+#conscience-interpretation3 {
+    flex: 1;
+    color: white;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    box-shadow: 10px 10px 10px 10px rgba(249, 2, 2, 0.617);
+}
+
+#macbeth-interpretation3 label,
+#conscience-interpretation3 label {
+    display: inline-block;
+    margin-left: 8px;
+}
+
+#macbeth-interpretation3 h3,
+#conscience-interpretation3 h3 {
+    font-size: 2rem;
+    margin: 0 0 20px 0;
+    padding-top: 0;
+}
+
+/* contine button */
+
+#continueButton{
+    display: block;
+    margin: 30px auto;
+    font-size: 2.5rem;
+    background: #641414;
+    padding: 15px 30px;
+    cursor: pointer;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+#continueButton:hover{
+    transform: scale(1.05);
+}
+
+/* ending screen */
+#ending{
+    display: none;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    min-height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+#ending h1{
+    font-size: 3rem;
+    margin-bottom: 75px;
+}
+
+#ending p{
+    font-size: 1.5rem;
+}
+
+/*score display */
+#ending-options p{
+    font-size: 2rem;
+    font-weight: bold;
+    color: #f90202;
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+
+/* restart button */
+#restart-btn{
+    display: block;
+    margin: 30px auto;
+    font-size: 1.7rem;
+    background: #641414;
+    padding: 15px 30px;
+    cursor: pointer;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+#restart-btn:hover{
+    transform: scale(1.05);
+}  
+
+
+#macbeth-interpretation label,
+#conscience-interpretation label,
+#macbeth-interpretation2 label,
+#conscience-interpretation2 label,
+#macbeth-interpretation3 label,
+#conscience-interpretation3 label {
+    display: inline-block;
+    margin-bottom: 12px;
+}
